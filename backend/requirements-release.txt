@@ -1,0 +1,4 @@
+-r requirements-postgres.txt
+-r requirements-index.txt
+langgraph==1.3.4
+celery[redis]==5.7.0

@@ -1,0 +1,12 @@
+.git
+.github
+.local
+.venv
+myenv
+**/__pycache__
+**/.next
+**/node_modules
+**/*.pem
+**/*.key
+.env
+.env.*
