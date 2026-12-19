@@ -1,6 +1,6 @@
 # Multi-Agent PR Review System Checklist
 
-Follow the milestones in order and check off each task after you verify it. The [project brief](Multi-Agent-PR-Review-System.md) describes the full design. The [implementation trail](trail.md) has the current verification evidence and release gaps.
+Follow the milestones in order and check off each task after you verify it. The [project brief](Multi-Agent-PR-Review-System.md) describes the full design. See the [implementation plan](../plan.md) for the acceptance criteria.
 
 Milestone 5 is the MVP. Milestones 6–10 take it through the full project.
 

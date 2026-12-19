@@ -1,7 +1,7 @@
 # Multi-Agent PR Review System — Implementation Plan
 
 **Status:** Proposed implementation blueprint; no implementation or benchmark results are claimed.  
-**Companion specification:** [Multi-Agent-PR-Review-System.md](./Multi-Agent-PR-Review-System.md)  
+**Companion specification:** [Multi-Agent-PR-Review-System.md](./docs/Multi-Agent-PR-Review-System.md)\
 **Target:** A deployable, evidence-based GitHub pull request reviewer with ten cooperating agents, repository intelligence, verified inline reviews, a web dashboard, and measurable quality.  
 **Development model:** Vertical slices, with a runnable system and acceptance tests at the end of each milestone.
 
